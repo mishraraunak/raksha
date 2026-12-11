@@ -1,0 +1,7 @@
+2026-12-11 10:02:11 INFO orders-api started on port 8080
+2026-12-11 10:02:15 INFO deploy v2.14 rolled out
+2026-12-11 10:03:01 ERROR orders-api connection refused: payments-db:5432
+2026-12-11 10:03:02 ERROR orders-api connection refused: payments-db:5432
+2026-12-11 10:03:04 WARN orders-api retrying db connection (3/5)
+2026-12-11 10:03:09 ERROR orders-api connection refused: payments-db:5432
+2026-12-11 10:03:15 ERROR orders-api health check failed, returning 503
